@@ -9,7 +9,7 @@ This course uses **Ubuntu 24.04** and **ROS 2 Jazzy**. The lab computers are the
 | Work on a lab computer | [Lab computers](#lab-computers) |
 | Work at home on Windows | [Windows](#windows), then [Install the course software](#install-the-course-software) |
 | Work at home on a Mac | [Mac](#mac), then [Install the course software](#install-the-course-software) |
-| Work at home on Ubuntu 24.04 | [Install the course software](#install-the-course-software) |
+| Work at home on Linux (Ubuntu 24.04) | [Install the course software](#install-the-course-software) |
 
 ## Lab computers
 
