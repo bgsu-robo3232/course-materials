@@ -24,24 +24,23 @@ After this module, you can:
 
 You do not need to install anything on your own computer. All labs can be done on the lab computers. If you would also like to work at home, see the [setup guides](../setup/README.md).
 
+## Schedule
+
+| Week | Topics | Activity | Due |
+|---|---|---|---|
+| 1 | Course overview, why we simulate robots, history of ROS, from ROS 1 to ROS 2 | **Lab 1, Part A:** GitHub and VS Code | See Canvas |
+| 2 | Linux terminal, Python review, ROS 2 workspaces | **Lab 1, Part B:** Build your workspace | See Canvas |
 
 ## Lab computers
 
 | Item | Version |
+|---|---|
 | Computer | NVIDIA Jetson Orin NX |
 | ROS 2 | Jazzy |
 | Editor | VS Code |
 
 Check that ROS 2 is ready by opening a terminal and running:
 
-```bash
-source /opt/ros/jazzy/setup.bash
-echo $ROS_DISTRO
-```
-
-You should see `jazzy`.
-
-################ Lab Activities #############
 ## Lab 1
 
 Open the Lab 1 link in Canvas and accept the assignment. You will get your own private repository with the starter files.
