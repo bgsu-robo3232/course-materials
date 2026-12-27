@@ -127,7 +127,6 @@ Your repository is also your ROS 2 workspace. Packages go in its `src` folder.
 | Item | Where |
 |---|---|
 | `hello.py` and `src/my_first_package` | Your GitHub repository |
-| Completed `AI_USE.md` | Your GitHub repository |
 | Screenshot of `hello_node` running | Canvas ||
 
 ## Self-check 
