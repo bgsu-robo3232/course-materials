@@ -130,9 +130,12 @@ Your repository is also your ROS 2 workspace. Packages go in its `src` folder.
 | Completed `AI_USE.md` | Your GitHub repository |
 | Screenshot of `hello_node` running | Canvas ||
 
-## Using AI
-
-You may use AI tools to explain errors and commands or to help you write code. You must understand what you submit and be ready to explain it. Record in `AI_USE.md` what you asked, what you used, and how you checked it.
+## Self-check 
+ 
+- [ ] My code appears on GitHub
+- [ ] My workspace builds without errors
+- [ ] I can explain what `git add`, `git commit`, and `git push` each do
+- [ ] I can explain why we `source` a ROS 2 workspace
 
 ## Common problems
 
