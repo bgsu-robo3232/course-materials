@@ -44,6 +44,19 @@ You will run Ubuntu inside Windows using WSL. This needs Windows 11, or Windows 
 5. Install [VS Code](https://code.visualstudio.com/) **in Windows**, not in Ubuntu.
 6. In VS Code, open **Extensions** and install **WSL** by Microsoft.
 
+#### Opening an Ubuntu terminal
+ 
+You will often need two or more Ubuntu terminals at once. Use any of these:
+ 
+- **New tab (easiest):** in Windows Terminal, click the **down arrow** next to the **+** tab button and choose **Ubuntu-24.04**.
+- **From PowerShell or Command Prompt, in the same tab:**
+ 
+  ```powershell
+  wsl -d Ubuntu-24.04 --cd ~
+  ```
+ 
+  Type `exit` to go back to PowerShell.
+
 Continue to [Install the course software](#install-the-course-software). Run those commands in the **Ubuntu** window, not PowerShell.
 
 > Keep course files in your Ubuntu home folder (`~`), not under `/mnt/c`. Builds are much faster there.
@@ -83,7 +96,27 @@ lsb_release -rs
 
 You need `24.04`. ROS 2 Jazzy will not install this way on other versions.
 
-### 2. Add the ROS 2 software source
+### 2. Set the locale
+ 
+ROS 2 needs a language setting (locale) that supports UTF-8 text. Check yours:
+ 
+```bash
+locale
+```
+ 
+If the `LANG` line ends in `UTF-8`, go to step 3. If not, run:
+ 
+```bash
+sudo apt update
+sudo apt install -y locales
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+```
+ 
+Run `locale` again to check that `LANG` now shows `en_US.UTF-8`.
+ 
+### 3. Add the ROS 2 software source
 
 ```bash
 sudo apt update
@@ -99,7 +132,7 @@ curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-a
 sudo dpkg -i /tmp/ros2-apt-source.deb
 ```
 
-### 3. Install ROS 2 Jazzy
+### 4. Install ROS 2 Jazzy
 
 ```bash
 sudo apt update
@@ -109,7 +142,7 @@ sudo apt install -y ros-jazzy-desktop ros-dev-tools
 
 This is a large download and may take a while.
 
-### 4. Load ROS 2 automatically
+### 5. Load ROS 2 automatically
 
 Run this **once**. It loads ROS 2 in every new terminal:
 
@@ -118,7 +151,7 @@ echo "source /opt/ros/jazzy/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### 5. Install VS Code (Mac and Ubuntu only)
+### 6. Install VS Code (Mac and Ubuntu only)
 
 Windows users already did this.
 
