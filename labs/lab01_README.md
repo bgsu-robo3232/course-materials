@@ -186,7 +186,6 @@ git add ANSWERS.md
 git commit -m "Complete answers"
 git push
 ```
-   ```
 
 ## What to submit
 
@@ -207,9 +206,9 @@ git push
 | Item | Points |
 |---|---|
 | `hello.py` runs and prints the correct message | 3 |
-| ROS 2 package builds and prints my own message | 3 |
-| At least three commits with clear messages | 1 |
-| `ANSWERS.md` is complete and in my own words | 3 |
+| ROS 2 package builds and prints the message | 3 |
+| At least three commits with clear messages | 2 |
+| `ANSWERS.md` is complete and in my own words | 2 |
 
 
 ## Common problems
