@@ -1,49 +1,26 @@
-
-**ROBO 3232: Robot Modeling and Simulation** 
-# Module 1: Development Environment
-
-In this module you set up the tools you will use all semester: Linux, VS Code, Git and GitHub, Python, and a ROS 2 workspace. By the end, you will be able to write code, run it on a lab computer, and submit it through GitHub.
-No Linux, Git, or ROS experience is expected.
-
-## Learning goals
-
-After this module, you can:
-
-- Explain why robot modeling and simulation matter, and where ROS 2 fits in
-- Move around Linux and manage files from the terminal
-- Edit and run Python programs in VS Code
-- Save and submit your work with Git and GitHub
-- Create and build a ROS 2 workspace
-
-## Before the first lab
-
-- [ ] Create a [GitHub account](https://github.com/signup) and turn on two-factor authentication
-- [ ] Submit your GitHub username in the Canvas survey
-- [ ] Accept the emailed invitation to the course organization
-- [ ] Read this page
-
-You do not need to install anything on your own computer. All labs can be done on the lab computers. If you would also like to work at home, see the [setup guides](../setup/README.md).
-
-## Schedule
-
-| Week | Topics | Activity | Due |
-|---|---|---|---|
-| 1 | Course overview, why we simulate robots, history of ROS, from ROS 1 to ROS 2 | **Lab 1, Part A:** GitHub and VS Code | See Canvas |
-| 2 | Linux terminal, Python review, ROS 2 workspaces | **Lab 1, Part B:** Build your workspace | See Canvas |
-
-## Lab computers
-
-| Item | Version |
+# Lab 1: GitHub, VS Code, and Your First ROS 2 Package
+ 
+**ROBO 3232** | Due date: see Canvas
+ 
+## Goal
+ 
+Learn to work in VS Code, write a small Python program, build your first ROS 2 package, and submit both with Git.
+ 
+## Get your Lab 1 repository
+ 
+You do your work in your own private repository. **Do not create it yourself.** GitHub makes it when you accept the assignment.
+ 
+1. Accept the emailed invitation to the course organization, if you have not already.
+2. Open the **Lab 1 link in Canvas** and sign in with your GitHub account.
+3. Accept the assignment, then open your new repository. Its name ends with your GitHub username.
+ 
+| Item in your repository | What to do with it |
 |---|---|
-| Computer | NVIDIA Jetson Orin NX |
-| ROS 2 | Jazzy |
-| Editor | VS Code |
+| `src/` | Create your ROS 2 package here in Part B |
+| `ANSWERS.md` | Fill in during Part C |
 
-Check that ROS 2 is ready by opening a terminal and running:
-
-## Lab 1
-
-Open the Lab 1 link in Canvas and accept the assignment. You will get your own private repository with the starter files.
+ 
+Keep this page open in your browser while you work.
 
 ### Part A: GitHub and VS Code
 
