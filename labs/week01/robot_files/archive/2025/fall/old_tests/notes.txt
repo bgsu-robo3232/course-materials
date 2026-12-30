@@ -1,0 +1,4 @@
+Test notes, fall 2025
+
+The arm passed 48 of 50 trials.
+The robot's nickname is: Ziggy

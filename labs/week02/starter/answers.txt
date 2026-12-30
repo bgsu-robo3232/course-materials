@@ -1,0 +1,6 @@
+turtlesim_node_name=
+cmd_vel_type=
+pose_type=
+pose_field_count=
+pose_rate_hz=
+clear_service=

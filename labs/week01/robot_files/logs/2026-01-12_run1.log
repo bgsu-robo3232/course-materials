@@ -1,0 +1,220 @@
+2026-01-12 10:00:00 INFO [joint3] status nominal
+2026-01-12 10:00:01 INFO [lidar] heartbeat ok
+2026-01-12 10:00:02 INFO [joint1] status nominal
+2026-01-12 10:00:03 INFO [camera] param loaded
+2026-01-12 10:00:04 INFO [joint3] heartbeat ok
+2026-01-12 10:00:05 INFO [battery] scan received
+2026-01-12 10:00:06 INFO [lidar] status nominal
+2026-01-12 10:00:07 INFO [planner] waypoint reached
+2026-01-12 10:00:08 INFO [lidar] waypoint reached
+2026-01-12 10:00:09 WARN [camera] dropped 1 frame
+2026-01-12 10:00:10 INFO [battery] param loaded
+2026-01-12 10:00:11 INFO [wifi] published 30 frames
+2026-01-12 10:00:12 INFO [camera] param loaded
+2026-01-12 10:00:13 INFO [battery] waypoint reached
+2026-01-12 10:00:14 INFO [joint3] status nominal
+2026-01-12 10:00:15 INFO [lidar] param loaded
+2026-01-12 10:00:16 INFO [joint3] status nominal
+2026-01-12 10:00:17 INFO [wifi] heartbeat ok
+2026-01-12 10:00:18 INFO [joint1] battery 11.58 V
+2026-01-12 10:00:19 INFO [joint1] published 30 frames
+2026-01-12 10:00:20 INFO [joint3] temperature 40 C
+2026-01-12 10:00:21 INFO [battery] published 30 frames
+2026-01-12 10:00:22 INFO [lidar] scan received
+2026-01-12 10:00:23 INFO [joint1] status nominal
+2026-01-12 10:00:24 INFO [camera] published 30 frames
+2026-01-12 10:00:25 WARN [joint2] latency 93 ms above target
+2026-01-12 10:00:26 INFO [joint3] waypoint reached
+2026-01-12 10:00:27 INFO [camera] published 30 frames
+2026-01-12 10:00:28 INFO [joint3] published 30 frames
+2026-01-12 10:00:29 INFO [joint3] published 30 frames
+2026-01-12 10:00:30 INFO [joint3] published 30 frames
+2026-01-12 10:00:31 ERROR [lidar] no scan for 2.0 s
+2026-01-12 10:00:32 INFO [joint3] battery 11.6 V
+2026-01-12 10:00:33 INFO [joint1] waypoint reached
+2026-01-12 10:00:34 INFO [battery] temperature 45 C
+2026-01-12 10:00:35 INFO [joint2] scan received
+2026-01-12 10:00:36 INFO [joint1] temperature 36 C
+2026-01-12 10:00:37 INFO [joint2] published 30 frames
+2026-01-12 10:00:38 INFO [joint2] param loaded
+2026-01-12 10:00:39 INFO [joint1] battery 11.9 V
+2026-01-12 10:00:40 INFO [wifi] heartbeat ok
+2026-01-12 10:00:41 INFO [camera] battery 12.59 V
+2026-01-12 10:00:42 INFO [joint2] published 30 frames
+2026-01-12 10:00:43 INFO [battery] scan received
+2026-01-12 10:00:44 INFO [joint3] scan received
+2026-01-12 10:00:45 INFO [joint1] published 30 frames
+2026-01-12 10:00:46 INFO [lidar] param loaded
+2026-01-12 10:00:47 INFO [wifi] status nominal
+2026-01-12 10:00:48 INFO [lidar] published 30 frames
+2026-01-12 10:00:49 INFO [battery] published 30 frames
+2026-01-12 10:00:50 INFO [joint3] param loaded
+2026-01-12 10:00:51 INFO [joint3] published 30 frames
+2026-01-12 10:00:52 INFO [joint3] status nominal
+2026-01-12 10:00:53 INFO [battery] status nominal
+2026-01-12 10:00:54 INFO [camera] temperature 40 C
+2026-01-12 10:00:55 INFO [wifi] param loaded
+2026-01-12 10:00:56 WARN [joint1] battery 11.05 V getting low
+2026-01-12 10:00:57 INFO [joint1] battery 11.51 V
+2026-01-12 10:00:58 WARN [camera] temperature 61 C rising
+2026-01-12 10:00:59 INFO [wifi] waypoint reached
+2026-01-12 10:01:00 INFO [camera] published 30 frames
+2026-01-12 10:01:01 INFO [lidar] heartbeat ok
+2026-01-12 10:01:02 WARN [joint2] latency 113 ms above target
+2026-01-12 10:01:03 INFO [battery] published 30 frames
+2026-01-12 10:01:04 INFO [wifi] heartbeat ok
+2026-01-12 10:01:05 INFO [lidar] heartbeat ok
+2026-01-12 10:01:06 INFO [joint1] status nominal
+2026-01-12 10:01:07 INFO [lidar] battery 11.73 V
+2026-01-12 10:01:08 INFO [camera] published 30 frames
+2026-01-12 10:01:09 INFO [joint3] scan received
+2026-01-12 10:01:10 WARN [joint2] dropped 1 frame
+2026-01-12 10:01:11 INFO [planner] scan received
+2026-01-12 10:01:12 INFO [joint2] published 30 frames
+2026-01-12 10:01:13 INFO [joint2] waypoint reached
+2026-01-12 10:01:14 INFO [joint1] waypoint reached
+2026-01-12 10:01:15 INFO [joint2] temperature 40 C
+2026-01-12 10:01:16 WARN [joint2] temperature 60 C rising
+2026-01-12 10:01:17 INFO [lidar] status nominal
+2026-01-12 10:01:18 INFO [lidar] published 30 frames
+2026-01-12 10:01:19 WARN [joint3] dropped 1 frame
+2026-01-12 10:01:20 INFO [battery] status nominal
+2026-01-12 10:01:21 INFO [joint1] status nominal
+2026-01-12 10:01:22 INFO [joint3] temperature 41 C
+2026-01-12 10:01:23 INFO [lidar] status nominal
+2026-01-12 10:01:24 INFO [lidar] battery 12.02 V
+2026-01-12 10:01:25 INFO [joint2] scan received
+2026-01-12 10:01:26 INFO [joint2] status nominal
+2026-01-12 10:01:27 INFO [planner] waypoint reached
+2026-01-12 10:01:28 ERROR [joint2] position limit exceeded
+2026-01-12 10:01:29 INFO [camera] temperature 40 C
+2026-01-12 10:01:30 WARN [joint2] latency 97 ms above target
+2026-01-12 10:01:31 INFO [battery] heartbeat ok
+2026-01-12 10:01:32 INFO [planner] waypoint reached
+2026-01-12 10:01:33 WARN [lidar] latency 119 ms above target
+2026-01-12 10:01:34 INFO [lidar] waypoint reached
+2026-01-12 10:01:35 INFO [wifi] temperature 38 C
+2026-01-12 10:01:36 INFO [planner] published 30 frames
+2026-01-12 10:01:37 INFO [battery] temperature 46 C
+2026-01-12 10:01:38 INFO [lidar] temperature 48 C
+2026-01-12 10:01:39 INFO [camera] scan received
+2026-01-12 10:01:40 INFO [battery] scan received
+2026-01-12 10:01:41 INFO [camera] scan received
+2026-01-12 10:01:42 INFO [joint2] param loaded
+2026-01-12 10:01:43 INFO [joint2] heartbeat ok
+2026-01-12 10:01:44 INFO [battery] waypoint reached
+2026-01-12 10:01:45 INFO [wifi] published 30 frames
+2026-01-12 10:01:46 INFO [planner] heartbeat ok
+2026-01-12 10:01:47 INFO [joint2] status nominal
+2026-01-12 10:01:48 INFO [joint3] published 30 frames
+2026-01-12 10:01:49 INFO [planner] temperature 46 C
+2026-01-12 10:01:50 INFO [joint1] heartbeat ok
+2026-01-12 10:01:51 INFO [joint1] waypoint reached
+2026-01-12 10:01:52 INFO [joint3] published 30 frames
+2026-01-12 10:01:53 INFO [battery] battery 12.23 V
+2026-01-12 10:01:54 INFO [joint1] param loaded
+2026-01-12 10:01:55 INFO [joint1] heartbeat ok
+2026-01-12 10:01:56 INFO [joint3] waypoint reached
+2026-01-12 10:01:57 INFO [battery] status nominal
+2026-01-12 10:01:58 INFO [battery] waypoint reached
+2026-01-12 10:01:59 INFO [joint1] heartbeat ok
+2026-01-12 10:02:00 INFO [wifi] battery 12.14 V
+2026-01-12 10:02:01 INFO [joint3] param loaded
+2026-01-12 10:02:02 INFO [lidar] battery 11.59 V
+2026-01-12 10:02:03 INFO [battery] temperature 40 C
+2026-01-12 10:02:04 INFO [lidar] status nominal
+2026-01-12 10:02:05 INFO [wifi] status nominal
+2026-01-12 10:02:06 INFO [joint2] scan received
+2026-01-12 10:02:07 INFO [joint1] param loaded
+2026-01-12 10:02:08 INFO [lidar] param loaded
+2026-01-12 10:02:09 INFO [camera] published 30 frames
+2026-01-12 10:02:10 WARN [lidar] battery 10.89 V getting low
+2026-01-12 10:02:11 INFO [battery] status nominal
+2026-01-12 10:02:12 INFO [wifi] param loaded
+2026-01-12 10:02:13 INFO [joint3] waypoint reached
+2026-01-12 10:02:14 INFO [planner] battery 12.04 V
+2026-01-12 10:02:15 INFO [joint2] published 30 frames
+2026-01-12 10:02:16 INFO [camera] scan received
+2026-01-12 10:02:17 INFO [joint3] temperature 41 C
+2026-01-12 10:02:18 INFO [joint3] battery 12.13 V
+2026-01-12 10:02:19 INFO [battery] param loaded
+2026-01-12 10:02:20 INFO [planner] temperature 37 C
+2026-01-12 10:02:21 INFO [joint1] published 30 frames
+2026-01-12 10:02:22 INFO [joint2] temperature 48 C
+2026-01-12 10:02:23 INFO [lidar] heartbeat ok
+2026-01-12 10:02:24 INFO [camera] battery 12.59 V
+2026-01-12 10:02:25 INFO [lidar] scan received
+2026-01-12 10:02:26 INFO [wifi] param loaded
+2026-01-12 10:02:27 INFO [battery] status nominal
+2026-01-12 10:02:28 INFO [planner] heartbeat ok
+2026-01-12 10:02:29 INFO [joint1] param loaded
+2026-01-12 10:02:30 INFO [wifi] waypoint reached
+2026-01-12 10:02:31 INFO [battery] battery 12.5 V
+2026-01-12 10:02:32 INFO [joint1] published 30 frames
+2026-01-12 10:02:33 INFO [lidar] published 30 frames
+2026-01-12 10:02:34 INFO [battery] status nominal
+2026-01-12 10:02:35 INFO [joint2] scan received
+2026-01-12 10:02:36 INFO [planner] status nominal
+2026-01-12 10:02:37 INFO [joint1] temperature 46 C
+2026-01-12 10:02:38 INFO [battery] published 30 frames
+2026-01-12 10:02:39 INFO [lidar] waypoint reached
+2026-01-12 10:02:40 INFO [battery] param loaded
+2026-01-12 10:02:41 INFO [joint1] waypoint reached
+2026-01-12 10:02:42 INFO [camera] battery 11.96 V
+2026-01-12 10:02:43 INFO [wifi] waypoint reached
+2026-01-12 10:02:44 INFO [joint3] param loaded
+2026-01-12 10:02:45 INFO [joint1] battery 12.36 V
+2026-01-12 10:02:46 INFO [joint1] heartbeat ok
+2026-01-12 10:02:47 INFO [joint3] waypoint reached
+2026-01-12 10:02:48 INFO [joint3] param loaded
+2026-01-12 10:02:49 INFO [battery] published 30 frames
+2026-01-12 10:02:50 INFO [wifi] param loaded
+2026-01-12 10:02:51 INFO [wifi] scan received
+2026-01-12 10:02:52 INFO [wifi] published 30 frames
+2026-01-12 10:02:53 INFO [wifi] heartbeat ok
+2026-01-12 10:02:54 INFO [joint1] waypoint reached
+2026-01-12 10:02:55 INFO [joint3] param loaded
+2026-01-12 10:02:56 ERROR [planner] goal unreachable
+2026-01-12 10:02:57 INFO [wifi] battery 11.87 V
+2026-01-12 10:02:58 INFO [planner] param loaded
+2026-01-12 10:02:59 INFO [planner] temperature 36 C
+2026-01-12 10:03:00 INFO [joint1] battery 12.51 V
+2026-01-12 10:03:01 INFO [joint3] battery 12.15 V
+2026-01-12 10:03:02 INFO [joint1] temperature 36 C
+2026-01-12 10:03:03 INFO [battery] scan received
+2026-01-12 10:03:04 INFO [planner] status nominal
+2026-01-12 10:03:05 INFO [joint1] status nominal
+2026-01-12 10:03:06 WARN [joint1] battery 11.34 V getting low
+2026-01-12 10:03:07 INFO [wifi] status nominal
+2026-01-12 10:03:08 INFO [joint3] param loaded
+2026-01-12 10:03:09 INFO [joint1] waypoint reached
+2026-01-12 10:03:10 INFO [battery] battery 11.56 V
+2026-01-12 10:03:11 INFO [camera] temperature 41 C
+2026-01-12 10:03:12 INFO [lidar] status nominal
+2026-01-12 10:03:13 INFO [joint3] waypoint reached
+2026-01-12 10:03:14 INFO [joint1] status nominal
+2026-01-12 10:03:15 WARN [planner] temperature 61 C rising
+2026-01-12 10:03:16 INFO [joint3] published 30 frames
+2026-01-12 10:03:17 INFO [battery] heartbeat ok
+2026-01-12 10:03:18 WARN [joint1] dropped 1 frame
+2026-01-12 10:03:19 INFO [lidar] battery 12.11 V
+2026-01-12 10:03:20 INFO [joint1] scan received
+2026-01-12 10:03:21 INFO [camera] param loaded
+2026-01-12 10:03:22 INFO [planner] status nominal
+2026-01-12 10:03:23 INFO [planner] scan received
+2026-01-12 10:03:24 INFO [joint1] waypoint reached
+2026-01-12 10:03:25 INFO [joint1] heartbeat ok
+2026-01-12 10:03:26 INFO [battery] published 30 frames
+2026-01-12 10:03:27 INFO [planner] heartbeat ok
+2026-01-12 10:03:28 INFO [joint3] battery 11.86 V
+2026-01-12 10:03:29 WARN [battery] temperature 60 C rising
+2026-01-12 10:03:30 INFO [planner] heartbeat ok
+2026-01-12 10:03:31 INFO [lidar] heartbeat ok
+2026-01-12 10:03:32 INFO [wifi] param loaded
+2026-01-12 10:03:33 INFO [joint1] waypoint reached
+2026-01-12 10:03:34 WARN [wifi] battery 11.08 V getting low
+2026-01-12 10:03:35 INFO [lidar] scan received
+2026-01-12 10:03:36 INFO [lidar] waypoint reached
+2026-01-12 10:03:37 INFO [wifi] temperature 43 C
+2026-01-12 10:03:38 INFO [joint2] heartbeat ok
+2026-01-12 10:03:39 INFO [battery] battery 11.86 V

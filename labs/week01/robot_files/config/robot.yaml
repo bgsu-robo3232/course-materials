@@ -1,0 +1,5 @@
+robot:
+  name: falcon_arm
+  joints: 3
+  max_speed: 1.5   # rad/s
+  controller_rate: 100  # Hz
